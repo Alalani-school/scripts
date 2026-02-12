@@ -1,8 +1,0 @@
-if (!code) return;
-if (code == null) return;
-google.script.run.withSuccessHandler(isValid => {
-    if (isValid) {
-      sessionKey = code;
-      google.script.run.sendMessage(Admin, sessionKey);
-    }
-}
